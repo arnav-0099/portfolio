@@ -7,7 +7,7 @@
 class PhotoManager {
   constructor() {
     this.storageKey = 'arnav_custom_profile_photo';
-    this.defaultAvatar = 'assets/images/profile-avatar.svg';
+    this.defaultAvatar = 'assets/images/profile.jpg';
     this.imgElements = document.querySelectorAll('.profile-photo-img');
     this.uploadInput = document.getElementById('photo-upload-input');
     this.modal = document.getElementById('photo-modal');
