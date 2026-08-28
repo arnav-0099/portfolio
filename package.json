@@ -1,0 +1,22 @@
+{
+  "name": "arnav-saini-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Arnav Saini - Computer Science Engineer & IoT Developer",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "serve": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "arnav-saini",
+    "developer",
+    "iot",
+    "esp32",
+    "cybersecurity",
+    "lpu",
+    "vercel"
+  ],
+  "author": "Arnav Saini <sainiarnav2007@gmail.com>",
+  "license": "MIT"
+}

@@ -1,0 +1,104 @@
+/**
+ * Theme Definitions
+ * 1. Cosmic Violet (Default - Soumyajit reference vibe)
+ * 2. Sleek Onyx (Hamish reference vibe)
+ * 3. Cyberpunk Neon (Futuristic electric vibe)
+ * 4. Emerald Matrix (Modern clean dark mint)
+ */
+
+:root,
+body[data-theme="cosmic"] {
+  --bg-main: #0b0c16;
+  --bg-secondary: #121426;
+  --bg-card: rgba(22, 25, 48, 0.65);
+  --bg-card-hover: rgba(30, 35, 68, 0.85);
+  --border-card: rgba(147, 130, 255, 0.18);
+  --border-card-hover: rgba(147, 130, 255, 0.45);
+  
+  --primary: #818cf8;
+  --primary-rgb: 129, 140, 248;
+  --primary-glow: rgba(129, 140, 248, 0.4);
+  --primary-dark: #6366f1;
+  --secondary: #c084fc;
+  --accent: #38bdf8;
+  
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  
+  --nav-bg: rgba(11, 12, 22, 0.75);
+  --modal-overlay: rgba(5, 6, 12, 0.85);
+  --theme-gradient: linear-gradient(135deg, #818cf8 0%, #c084fc 50%, #38bdf8 100%);
+}
+
+body[data-theme="onyx"] {
+  --bg-main: #09090b;
+  --bg-secondary: #141417;
+  --bg-card: rgba(24, 24, 27, 0.65);
+  --bg-card-hover: rgba(39, 39, 42, 0.85);
+  --border-card: rgba(255, 255, 255, 0.12);
+  --border-card-hover: rgba(255, 255, 255, 0.35);
+  
+  --primary: #e4e4e7;
+  --primary-rgb: 228, 228, 231;
+  --primary-glow: rgba(255, 255, 255, 0.25);
+  --primary-dark: #a1a1aa;
+  --secondary: #d4d4d8;
+  --accent: #f43f5e;
+  
+  --text-main: #fafafa;
+  --text-muted: #a1a1aa;
+  --text-dim: #71717a;
+  
+  --nav-bg: rgba(9, 9, 11, 0.8);
+  --modal-overlay: rgba(0, 0, 0, 0.9);
+  --theme-gradient: linear-gradient(135deg, #ffffff 0%, #a1a1aa 50%, #71717a 100%);
+}
+
+body[data-theme="cyberpunk"] {
+  --bg-main: #060913;
+  --bg-secondary: #0c1222;
+  --bg-card: rgba(14, 23, 42, 0.7);
+  --bg-card-hover: rgba(22, 36, 66, 0.9);
+  --border-card: rgba(236, 72, 153, 0.25);
+  --border-card-hover: rgba(6, 182, 212, 0.6);
+  
+  --primary: #ec4899;
+  --primary-rgb: 236, 72, 153;
+  --primary-glow: rgba(236, 72, 153, 0.45);
+  --primary-dark: #db2777;
+  --secondary: #06b6d4;
+  --accent: #f59e0b;
+  
+  --text-main: #ffffff;
+  --text-muted: #93c5fd;
+  --text-dim: #475569;
+  
+  --nav-bg: rgba(6, 9, 19, 0.8);
+  --modal-overlay: rgba(2, 4, 10, 0.9);
+  --theme-gradient: linear-gradient(135deg, #ec4899 0%, #06b6d4 100%);
+}
+
+body[data-theme="emerald"] {
+  --bg-main: #04130d;
+  --bg-secondary: #072318;
+  --bg-card: rgba(10, 42, 30, 0.65);
+  --bg-card-hover: rgba(15, 60, 43, 0.85);
+  --border-card: rgba(52, 211, 153, 0.22);
+  --border-card-hover: rgba(52, 211, 153, 0.5);
+  
+  --primary: #34d399;
+  --primary-rgb: 52, 211, 153;
+  --primary-glow: rgba(52, 211, 153, 0.4);
+  --primary-dark: #10b981;
+  --secondary: #2dd4bf;
+  --accent: #a7f3d0;
+  
+  --text-main: #f0fdf4;
+  --text-muted: #86efac;
+  --text-dim: #4ade80;
+  
+  --nav-bg: rgba(4, 19, 13, 0.8);
+  --modal-overlay: rgba(2, 10, 7, 0.9);
+  --theme-gradient: linear-gradient(135deg, #34d399 0%, #2dd4bf 50%, #6ee7b7 100%);
+}
